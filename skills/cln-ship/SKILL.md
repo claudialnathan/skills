@@ -1,9 +1,9 @@
 ---
-name: ship
+name: cln-ship
 description: 'This skill should be used when the user asks to "commit this", "commit and push", "ship this", "open a PR", "make the PR pass", "resolve review comments", or "get the PR ready". It is the owner''s commit-push-PR loop: coherent Conventional Commits, a delivery route chosen from repository evidence, then stabilize the current PR head for a human to merge. It never merges or enables auto-merge without an explicit request. A target repository may wrap it with a local ship-* skill that names that repo''s gates; this file owns the loop.'
 ---
 
-# ship
+# cln-ship
 
 Deliver the repository's complete pending work with durable history, then finish the review path the repository uses.
 
@@ -17,7 +17,7 @@ Invocation authorizes committing, pushing, opening or updating a PR, fixing in-s
 
 ## Repo wrappers
 
-A target repository may keep a local skill named `ship-<project>` that names `skills:ship`, then states that repository's local commands, required check names, permission-gated files, and draft or ready behaviour. Load this file for the loop. The wrapper wins where the two differ. If this skill is absent, follow the wrapper alone and say so.
+A target repository may keep a local skill named `ship-<project>` that names `skills:cln-ship`, then states that repository's local commands, required check names, permission-gated files, and draft or ready behaviour. Load this file for the loop. The wrapper wins where the two differ. If this skill is absent, follow the wrapper alone and say so.
 
 This file never names a target repository's package scripts or required checks. Discover those from the wrapper, or from that repository's hooks, workflows, and package scripts.
 

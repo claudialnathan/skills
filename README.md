@@ -34,7 +34,7 @@ npx skills add claudialnathan/skills
 | [optimistic-ui](skills/optimistic-ui/SKILL.md) | Immediate UI updates with rollback. |
 | [quality-audit](skills/quality-audit/SKILL.md) | Repository and launch-readiness audit; explicit invocation only. |
 | [saltintesta](skills/saltintesta/SKILL.md) | Clear, concise prose. |
-| [ship](skills/ship/SKILL.md) | Commit, push, and prepare a PR for human merge. |
+| [cln-ship](skills/cln-ship/SKILL.md) | Commit, push, and prepare a PR for human merge. |
 | [use-browser](skills/use-browser/SKILL.md) | Reproduce bugs and verify web UI changes. |
 | [video-to-ascii](skills/video-to-ascii/SKILL.md) | Convert video or GIF to ASCII animation; work in progress. |
 | [web-launch-checklist](skills/web-launch-checklist/SKILL.md) | Evidence-backed release checklist. |
